@@ -22,6 +22,7 @@ CL_Compressor is organized into a multi-stage asynchronous pipeline:
 [Chunking Engine]
 
 ↓
+
 [Dedup Core] → (reference blocks)
 
 ↓
