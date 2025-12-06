@@ -7,10 +7,10 @@ CL_Compressor includes multiple helper utilities.
 ## Tools
 
 ### `explorer.py`
-View internal structure of `.clpack` files.
+View internal structure of `.xxx` files.
 
 ### `generate_tree_map.py`
-Precompute directory trees for batch processing.
+Compute directory trees and build html file
 
 ### `gpu_selector.py`
 GPU detection + benchmark.
