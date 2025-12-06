@@ -41,3 +41,20 @@ CL_Compressor is organized into a multi-stage asynchronous pipeline:
 
 [Write-Out Engine + Footer]
 
+
+---
+
+## Key Components
+
+- **Asynchronous design**: avoids bottlenecks  
+- **Global dedup index**: dictionary shared across files  
+- **GPU kernel**: custom LZ4 implementation  
+- **CPU fallback**: heavily optimized  
+- **Queue-based orchestration**  
+- **Deterministic block ordering**  
+- **Structured output format**  
+
+---
+
+Return to: [[Home]]
+
