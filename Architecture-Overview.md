@@ -14,16 +14,29 @@ CL_Compressor is organized into a multi-stage asynchronous pipeline:
 ---
 
 ## High-Level Architecture
+
 [Async Scanner]
+
 ↓
+
 [Chunking Engine]
+
 ↓
 [Dedup Core] → (reference blocks)
+
 ↓
+
 [GPU/CPU Compressors]
+
 ↓
+
 [Block Assembler]
+
 ↓
+
 [Metadata Mapping]
+
 ↓
+
 [Write-Out Engine + Footer]
+
